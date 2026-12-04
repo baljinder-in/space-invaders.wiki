@@ -5,8 +5,8 @@ This project uses `pathlib.Path` for OS-independent asset loading and isolates d
 
 ### 1. Clone the repository
 ```bash
-git clone <YOUR_REPOSITORY_URL>
-cd <REPOSITORY_FOLDER>
+git clone https://github.com/baljinder-in/space-invaders.git
+cd space-invaders
 ```
 
 ### 2. Create and activate a virtual environment
