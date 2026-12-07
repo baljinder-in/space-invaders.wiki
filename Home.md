@@ -11,9 +11,9 @@ A classic arcade Space Invaders implementation built in Python using `pygame`, d
 
 ## Wiki Navigation
 * [[Architecture & Setup]] — Installation, repository layout, and `Game` loop integration
-* [[1. Invaders System]] — Three-tier alien formation, horizontal patrol, dynamic speed scaling, and randomized firing (Baljinder Singh)
-* [[2. Player & Combat]] — Defender movement, continuous laser fire, collisions, scoring, and lives (Aaditya Chahuan)
-* [[3. Destructible Barriers]] — Four green shields and bidirectional projectile erosion (Muhammad Muaz)
+* [[Invaders System]] — Three-tier alien formation, horizontal patrol, dynamic speed scaling, and randomized firing (Baljinder Singh)
+* [[Player & Combat]] — Defender movement, continuous laser fire, collisions, scoring, and lives (Aaditya Chahuan)
+* [[Destructible Barriers]] — Four green shields and bidirectional projectile erosion (Muhammad Muaz)
 * [[Testing & Quality Assurance]] — GitHub Issue/PR peer-review workflow and component test matrix
 
 ## Controls & Win/Loss Conditions
