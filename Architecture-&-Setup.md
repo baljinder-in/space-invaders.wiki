@@ -1,7 +1,7 @@
 ## Install, setup and configure (Windows)
 Dependencies are listed in the `requirements.txt` which are isolated within a local python virtual environment called `.venv` with `pygame>=2.6.0`.
 
-1. **Create a clone of the repository:** `git clone <YOUR_REPOSITORY_URL>` and change to the `space-invaders` directory.
+1. **Create a clone of the repository:** `git clone https://github.com/baljinder-in/space-invaders.git` and change to the `space-invaders` directory.
 2. **Install dependencies and run:** `pip install -r requirements.txt` and then play the game using `python main.py`.
 
 ## Repository Structure
