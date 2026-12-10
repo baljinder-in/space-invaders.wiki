@@ -1,5 +1,3 @@
-# Architecture & Setup
-
 ## Install, setup and configure (Windows)
 Dependencies are listed in the `requirements.txt` which are isolated within a local python virtual environment called `.venv` with `pygame>=2.6.0`.
 
