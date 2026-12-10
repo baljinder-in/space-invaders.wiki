@@ -1,8 +1,17 @@
 ## Install, setup and configure (Windows)
 Dependencies are listed in the `requirements.txt` which are isolated within a local python virtual environment called `.venv` with `pygame>=2.6.0`.
 
-1. **Create a clone of the repository:** `git clone https://github.com/baljinder-in/space-invaders.git` and change to the `space-invaders` directory.
-2. **Install dependencies and run:** `pip install -r requirements.txt` and then play the game using `python main.py`.
+1. **Create a clone of the repository:**
+   ```powershell
+   git clone https://github.com/baljinder-in/space-invaders.git
+   cd space-invaders
+   ```
+
+2. **Install dependencies and run:**
+   ```powershell
+   pip install -r requirements.txt
+   python main.py
+   ```
 
 ## Repository Structure
 * `font/Jersey10-Regular.ttf`: HUD score font
