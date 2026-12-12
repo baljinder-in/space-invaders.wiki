@@ -1,3 +1,16 @@
+## Requirement 1: Invaders Array and AI Behavior (Baljinder Singh)
+
+**Problem Faced:**  
+After each alien was destroyed, the alien movement speed (`alienSpeed`) was increased by `0.07`, but they were fractional numbers; this did not work well with the rectangle coordinates (`rect`) found in Pygame, which accept only whole numbers. The direct addition of decimals caused the aliens to lose the fractional part, so that small increases in the aliens' speed did not seem to make any difference until they reached the next integer; the fractional part meant that aliens could become misaligned.
+
+<img width="301" height="301" alt="image" src="https://github.com/user-attachments/assets/a7d4f503-6d21-4368-88b6-b025b0809697" />
+
+**How It Was Solved:**  
+The horizontal position of each `Alien` sprite was assigned a separate floating point variable (`x`) and set to the initial horizontal position. The `direction` times the `speed` is added to the floating-point member `x` during each frame of the `update` method and then the integer rectangle position (`rect`) is updated by a call to `round`. This simulated fractional acceleration throughout the frames, maintaining the whole fleet on track as they became faster.
+
+<img width="301" height="301" alt="image" src="https://github.com/user-attachments/assets/3f27f3bb-3436-421d-9909-9b4a63e1e085" />
+
+---
 ## Requirement 2: Player Combat, Collisions, and Lives (Aaditya Chahuan)
 
 **Problem Faced:**  
@@ -11,7 +24,6 @@ The `ready` variable was added to the `Player` class, along with `lastFire` and 
 <img width="301" height="301" alt="image" src="https://github.com/user-attachments/assets/678b3d09-f541-485f-9624-ab864081af07" />
 
 ---
-
 ## Requirement 3: Destructible Green Barriers (Muhammad Muaz)
 
 **Problem Faced:**  
