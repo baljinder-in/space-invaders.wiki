@@ -1,3 +1,17 @@
+## Requirement 2: Player Combat, Collisions, and Lives (Aaditya Chahuan)
+
+**Problem Faced:**  
+The initial problem was that many dozens of lasers would spawn in a solid beam every second (in the 60 FPS game loop) when the keyboard was polled inside the game with the Space key held down to allow the defender to shoot multiple bullets continuously. Restricting the player to one bullet on screen at a time, on the other hand, resulted in the bullet shooting one by one.
+
+<img width="301" height="301" alt="image" src="https://github.com/user-attachments/assets/3a312086-26f7-4ed7-9285-f1b71de1ee95" />
+
+**How It Was Solved:**  
+The `ready` variable was added to the `Player` class, along with `lastFire` and `laserTimeout` (500 msec). At any time in which `ready` is `True`, pressing `K_SPACE` will spawn a new `Laser` projectile into `lasers`, and set `ready` to `False`, while also setting `lastFire` to the current tick time. The `reloadLaser` method tests `get_ticks` each frame and resets `ready` to `True` after 500 milliseconds which allows for multiple bullets to fire a balanced rate per frame.
+
+<img width="301" height="301" alt="image" src="https://github.com/user-attachments/assets/678b3d09-f541-485f-9624-ab864081af07" />
+
+---
+
 ## Requirement 3: Destructible Green Barriers (Muhammad Muaz)
 
 **Problem Faced:**  
